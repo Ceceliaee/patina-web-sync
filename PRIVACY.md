@@ -79,11 +79,9 @@ Users can stop new synchronization by disabling Web Sync in Patina, clearing the
 
 ### Changes and Contact
 
-This policy may be updated when the extension changes its data handling. The updated policy and source will be published in this repository.
+This copy is historical. The [current privacy policy](https://github.com/Ceceliaee/patina/blob/main/extensions/web-sync/PRIVACY.md) is maintained with the extension in the Patina repository.
 
-For privacy questions or support, use the Patina Web Sync issue tracker:
-
-https://github.com/Ceceliaee/patina-web-sync/issues
+For privacy questions or support, use [Patina Issues](https://github.com/Ceceliaee/patina/issues). The [old issue tracker](https://github.com/Ceceliaee/patina-web-sync/issues) is retained for reference.
 
 ## 简体中文
 
@@ -151,8 +149,6 @@ Patina Web Sync 不出售用户数据，不把同步的网页数据用于广告�
 
 ### 变更与联系
 
-当扩展的数据处理方式变化时，本政策可能更新。更新后的政策和源码会发布在本仓库。
+此处保留历史版本。[现行隐私政策](https://github.com/Ceceliaee/patina/blob/main/extensions/web-sync/PRIVACY.md)与扩展源码一起在 Patina 主仓维护。
 
-隐私问题或支持请求请使用 Patina Web Sync Issues：
-
-https://github.com/Ceceliaee/patina-web-sync/issues
+隐私问题或支持请求请前往 [Patina Issues](https://github.com/Ceceliaee/patina/issues)。[旧反馈区](https://github.com/Ceceliaee/patina-web-sync/issues)仅供查阅。

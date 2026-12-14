@@ -2,6 +2,12 @@
 
 # Patina Web Sync
 
+**扩展已迁入 [Patina 主仓](https://github.com/Ceceliaee/patina/tree/main/extensions/web-sync)。**
+
+[下载 0.2.2](https://github.com/Ceceliaee/patina/releases/tag/web-sync-v0.2.2) · [求助或反馈问题](https://github.com/Ceceliaee/patina/issues) · [现行隐私政策](https://github.com/Ceceliaee/patina/blob/main/extensions/web-sync/PRIVACY.md)
+
+本仓库保留 0.2.1 及更早版本的源码、下载和说明。通过商店安装的扩展仍由浏览器更新。
+
 Patina 的本地网页活动同步扩展。
 
 [English](README.md) · 简体中文
@@ -48,7 +54,7 @@ Patina Web Sync 需要和 Patina 桌面应用配合使用。请先安装并打�
   <a href="https://microsoftedge.microsoft.com/addons/detail/gogmlpjhbfjghilmpcciedplifdiibai"><img src=".github/assets/store-badges/edge-add-ons.png" alt="从 Microsoft Edge 加载项安装 Patina Web Sync" height="36"></a>
 </p>
 
-无法使用上述商店时，可前往 [GitHub Releases](https://github.com/Ceceliaee/patina-web-sync/releases/latest) 手动安装。
+需要手动安装时，请查看[新版下载和安装说明](https://github.com/Ceceliaee/patina/blob/main/extensions/web-sync/README.zh-CN.md#手动安装)。本仓库仍可下载[历史版本](https://github.com/Ceceliaee/patina-web-sync/releases)。
 
 ## 连接 Patina
 
@@ -161,7 +167,7 @@ dist/extensions/firefox/
 
 如果你遇到问题，或发现网页同步行为异常，可以通过 GitHub Issues 反馈：
 
-- <https://github.com/Ceceliaee/patina-web-sync/issues>
+- <https://github.com/Ceceliaee/patina/issues>
 
 ## 许可证
 

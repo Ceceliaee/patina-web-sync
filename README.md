@@ -2,6 +2,12 @@
 
 # Patina Web Sync
 
+**Development has moved to [Patina](https://github.com/Ceceliaee/patina/tree/main/extensions/web-sync).**
+
+[Download 0.2.2](https://github.com/Ceceliaee/patina/releases/tag/web-sync-v0.2.2) · [Get help or report an issue](https://github.com/Ceceliaee/patina/issues) · [Current privacy policy](https://github.com/Ceceliaee/patina/blob/main/extensions/web-sync/PRIVACY.md)
+
+This repository preserves the source, downloads and instructions for versions through 0.2.1. Existing store installations update through your browser.
+
 Local webpage activity sync extension for Patina.
 
 English · [简体中文](README.zh-CN.md)
@@ -48,7 +54,7 @@ Choose your browser and install Patina Web Sync from its extension store:
   <a href="https://microsoftedge.microsoft.com/addons/detail/gogmlpjhbfjghilmpcciedplifdiibai"><img src=".github/assets/store-badges/edge-add-ons.png" alt="Get it from Microsoft Edge Add-ons" height="36"></a>
 </p>
 
-If you cannot use these stores, install manually from [GitHub Releases](https://github.com/Ceceliaee/patina-web-sync/releases/latest).
+For manual installation, use the [current packages and instructions](https://github.com/Ceceliaee/patina/tree/main/extensions/web-sync#manual-installation). [Earlier releases](https://github.com/Ceceliaee/patina-web-sync/releases) remain available here.
 
 ## Connect To Patina
 
@@ -161,7 +167,7 @@ dist/extensions/firefox/
 
 If you run into an issue or notice abnormal webpage sync behavior, use GitHub Issues:
 
-- <https://github.com/Ceceliaee/patina-web-sync/issues>
+- <https://github.com/Ceceliaee/patina/issues>
 
 ## License
 
